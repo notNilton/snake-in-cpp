@@ -1,0 +1,8 @@
+# Binários
+terminal
+snake
+*.o
+
+# Outros
+.vscode/
+.idea/
