@@ -40,3 +40,10 @@ Clean build artifacts:
 ```bash
 make clean
 ```
+
+
+## Documentation
+
+- [📋 Roadmap & TODOs](docs/TODO.md) - Planned features and project roadmap
+- [📐 Architecture](docs/ARCHITECTURE.md) - System architecture and components
+- [📄 License](LICENSE) - MIT License
